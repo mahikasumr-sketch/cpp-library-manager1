@@ -77,5 +77,10 @@ g++ -std=c++17 -Wall -Wextra *.cpp -o library_manager
 ```
 
 ## Execution Output Screenshots
+## Execution Output Screenshots
+<img width="1014" height="768" alt="Screenshot 2026-12-07 161458" src="https://github.com/user-attachments/assets/e7cbb776-cb54-4103-b34d-6ed9c6f75156" />
+<img width="970" height="724" alt="Screenshot 2026-12-07 161508" src="https://github.com/user-attachments/assets/83c470d0-9886-4724-a46d-05915028123a" />
+<img width="1312" height="1304" alt="Screenshot 2026-12-07 161519" src="https://github.com/user-attachments/assets/dc3ace8a-8aee-4ad5-9e1e-c98f865fef71" />
 
-Add your terminal screenshots here once uploaded to the repository.
+
+
